@@ -1,0 +1,52 @@
+[Script Info]
+Title: English (US)
+ScaledBorderAndShadow: yes
+Original Script: kodansha  [http://www.crunchyroll.com/user/kodansha]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H78171718,-1,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H78171718,-1,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H78171718,-1,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: Top Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H78171718,-1,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: Flashback,Trebuchet MS,24,&H00D9D9DB,&H000000FF,&H002E2E2F,&H78171718,-1,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: Flashback Italics,Trebuchet MS,24,&H00D9D9DB,&H000000FF,&H002E2E2F,&H78171718,-1,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: Flashback Top,Trebuchet MS,24,&H00D9D9DB,&H000000FF,&H002E2E2F,&H78171718,-1,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: Top Italics Lowered,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H78171718,-1,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0035,0
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:01:06.96,0:01:08.75,Default,Sign,0000,0000,0000,,{\fad(200,0)\blur5\t(0,310,\blur0.3)\fax-0.2\bord0\fnImpact\shad0\fs90\b1\c&HFFFFFF&\t(560,561,\c&H6000E6&)\t(580,1000,\c&H0100D1&)\pos(320,345)}MF Ghost
+Dialogue: 0,0:02:14.73,0:02:15.33,Default,Sign,0000,0000,0000,,{\fad(200,300)\bord0\alpha&H20&\fax-0.02\fscy48\fscx150\shad0\b1\fnArial\blur6\p1\c&H001FFF&\pos(544,290)}m 0 0 l 100 0 100 100 0 100{\p0}
+Dialogue: 1,0:02:14.73,0:02:19.11,Default,Sign,0000,0000,0000,,{\fad(330,300)\bord0.5\shad1.5\b1\fnArial\blur0.3\fax-0.15\3c&H5B5B5B&\t(4050,4620,\blur5)\pos(541,288)}The Voice\NCallout
+Dialogue: 0,0:12:08.58,0:12:12.54,Default,Sign,0000,0000,0000,,{\bord0\shad0\fnArial Black\fscx85\fs55\an1\blur0.3\c&H3F3A34&\t(\fscx105\fscy125)\move(116,230,64,242)}Katagiri Kanata
+Dialogue: 0,0:13:40.96,0:13:41.29,Default,Sign,0000,0000,0000,,{\fax-0.2\bord0\fnImpact\shad0\fs90\b1\c&HFCFFFC&\move(-140,218,200,218)}MF Ghost
+Dialogue: 0,0:13:41.29,0:13:41.50,Default,Sign,0000,0000,0000,,{\fax-0.2\bord0\fnImpact\shad0\fs90\b1\c&HFCFFFC&\move(200,218,340,218)}MF Ghost
+Dialogue: 0,0:13:41.50,0:13:41.71,Default,Sign,0000,0000,0000,,{\fax-0.2\bord0\fnImpact\shad0\fs90\b1\c&HFCFFFC&\move(340,218,420,218)}MF Ghost
+Dialogue: 0,0:13:41.71,0:13:42.71,Default,Sign,0000,0000,0000,,{\fad(0,300)\fax-0.2\bord0\fnImpact\shad0\fs90\b1\c&HFCFFFC&\move(420,218,440,218,0,200)}MF Ghost
+Dialogue: 1,0:13:42.50,0:13:45.01,Default,Sign,0000,0000,0000,,{\fad(530,0)\fax-0.2\bord0\fnImpact\shad0\fs90\b1\c&H0100D1&\pos(440,218)}MF Ghost
+Dialogue: 0,0:13:46.05,0:13:46.38,Default,Sign,0000,0000,0000,,{\fax-0.2\bord0\fnImpact\shad0\fs90\b1\c&HFCFFFC&\move(-140,218,200,218)}MF Ghost
+Dialogue: 0,0:13:46.38,0:13:46.59,Default,Sign,0000,0000,0000,,{\fax-0.2\bord0\fnImpact\shad0\fs90\b1\c&HFCFFFC&\move(200,218,340,218)}MF Ghost
+Dialogue: 0,0:13:46.59,0:13:46.80,Default,Sign,0000,0000,0000,,{\fax-0.2\bord0\fnImpact\shad0\fs90\b1\c&HFCFFFC&\move(340,218,420,218)}MF Ghost
+Dialogue: 0,0:13:46.80,0:13:50.01,Default,Sign,0000,0000,0000,,{\fax-0.2\bord0\fnImpact\shad0\fs90\b1\c&HFCFFFC&\move(420,218,440,218,0,200)}MF Ghost
+Dialogue: 0,0:16:06.36,0:16:08.11,Default,Sign,0000,0000,0000,,{\fad(200,0)\p1\bord0\shad0\blur0.5\fay0.05\fscx35\fscy95\c&H3294EA&\frz26.85\pos(335,287)}m 0 0 l 100 0 100 100 0 100{\p0}
+Dialogue: 1,0:16:06.36,0:16:08.11,Default,Sign,0000,0000,0000,,{\fad(200,0)\shad0\bord1.2\fs12\c&H141416&\4c&H171718&\3c&HC2C6BB&\pos(299,221)\frz16.5\fax0.1\frx14\fry8}Name
+Dialogue: 1,0:16:06.36,0:16:08.11,Default,Sign,0000,0000,0000,,{\fad(200,0)\shad0\bord1.2\fs12\c&H141416&\4c&H171718&\3c&HC2C6BB&\fax0.1\pos(306,238)\frz16.5\frx14\fry8}Age
+Dialogue: 1,0:16:06.36,0:16:08.11,Default,Sign,0000,0000,0000,,{\fad(200,0)\shad0\bord1.2\fs12\an1\c&H141416&\4c&H171718&\3c&HC2C6BB&\frz16.5\fax0.1\pos(363,221)\frx14\fry8\frx14\fry8}years old
+Dialogue: 1,0:16:06.36,0:16:08.11,Default,Sign,0000,0000,0000,,{\fad(200,0)\shad0\bord1.2\fs12\c&H141416&\4c&H171718&\3c&HC2C6BB&\frz16.5\fax0.1\frx14\fry8\pos(316,253)}Height
+Dialogue: 1,0:16:06.36,0:16:08.11,Default,Sign,0000,0000,0000,,{\fad(200,0)\shad0\bord1.2\fs11\fscx85\c&H141416&\4c&H171718&\3c&HC2C6BB&\fax0.1\frx14\fry8\pos(325,270)\frz17.34}Nationality
+Dialogue: 1,0:16:06.36,0:16:08.11,Default,Sign,0000,0000,0000,,{\fad(200,0)\shad0\bord1.2\fs12\c&H141416&\4c&H171718&\3c&HC2C6BB&\fax0.1\pos(435,236)\frz17.99\frx20\fry12}England
+Dialogue: 1,0:16:06.36,0:16:08.11,Default,Sign,0000,0000,0000,,{\fad(200,0)\shad0\bord1.2\fs12\c&H141416&\4c&H171718&\3c&HC2C6BB&\frz16.5\fax0.1\frx14\fry8\pos(334,286)}Car
+

@@ -1,0 +1,18 @@
+# Subtitles for MF_Ghost_S01E08_1080p_HEVC-[HIN-ENG-JAP]-PIKAHD.EU
+
+Language: eng
+Title: PIKAHD.EU
+Format: ass (ass)
+URL: https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/de0f89bd5d3c43ef_eng_0.ass
+Filename: de0f89bd5d3c43ef_eng_0.ass
+
+--------------------------------------------------------------------------------
+
+Language: eng
+Title: PIKAHD.EU
+Format: ass (ass)
+URL: https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/bf127ba8c09cbe87_eng_1.ass
+Filename: bf127ba8c09cbe87_eng_1.ass
+
+--------------------------------------------------------------------------------
+
